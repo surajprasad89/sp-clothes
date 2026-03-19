@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sp. Clothes Blog - Style trends and editorial space." />
+    <title>Blog | Sp. Clothes</title>
+  </head>
+  <body>
+    <app-header></app-header>
+    <main id="app-content">
+      <header class="page-header section-padding bg-dark text-light">
+        <div class="container center-text">
+          <h1 class="page-title fade-down">The Editorial</h1>
+          <p class="page-subtitle fade-down delay-1">Thoughts, trends, and musings on modern style.</p>
+        </div>
+      </header>
+      
+      <section class="blog-section section-padding">
+        <div class="container">
+          <div id="blog-posts" class="blog-grid"></div>
+        </div>
+      </section>
+    </main>
+    <app-footer></app-footer>
+    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/pages/blog.js"></script>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sp. Clothes Shop - Seamless product discovery." />
+    <title>Shop | Sp. Clothes</title>
+  </head>
+  <body>
+    <app-header></app-header>
+    <main id="app-content">
+      <header class="page-header section-padding bg-light">
+        <div class="container">
+          <h1 class="page-title fade-in">Shop Collection</h1>
+          <p class="page-subtitle fade-in delay-1">Explore our latest minimalist pieces crafted for everyday elegance.</p>
+        </div>
+      </header>
+      
+      <section class="shop-section section-padding">
+        <div class="container flex-layout">
+          <aside class="shop-filter">
+            <h3>Categories</h3>
+            <ul class="filter-list">
+              <li><button class="filter-btn active" data-filter="all">All</button></li>
+              <li><button class="filter-btn" data-filter="outerwear">Outerwear</button></li>
+              <li><button class="filter-btn" data-filter="tops">Tops</button></li>
+              <li><button class="filter-btn" data-filter="bottoms">Bottoms</button></li>
+            </ul>
+          </aside>
+          <div class="shop-main">
+            <div id="shop-products" class="product-grid"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <app-footer></app-footer>
+    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/pages/shop.js"></script>
+  </body>
+</html>
